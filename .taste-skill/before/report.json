@@ -1,0 +1,2668 @@
+{
+ "url": "http://127.0.0.1:5173/",
+ "at": "2026-12-08T17:35:52.519Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 9,
+   "filled": [
+    0.33,
+    0.4,
+    1,
+    0.67,
+    0.74,
+    0.44,
+    0.68,
+    0.98,
+    0.77
+   ],
+   "motion": {
+    "elements": 16,
+    "css": 4,
+    "transitions": 12,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 7669,
+     "screens": 8.5,
+     "words": 859,
+     "img": 0,
+     "video": 0,
+     "canvas": 0,
+     "svg": 56,
+     "sections": 11,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 2,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 2,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "TCP traffic, made visible.",
+     "words": 4,
+     "chars": 26,
+     "lines": 2,
+     "size": 74.9,
+     "vw": 5.2,
+     "font": "Stack Sans Headline",
+     "weight": 600,
+     "tracking": -0.052,
+     "leading": 0.99,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.34,
+     "top": 209,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "TCP traffic, made visible.",
+     "words": 4,
+     "lines": 2,
+     "size": 74.9,
+     "font": "Stack Sans Headline"
+    },
+    "headings": [
+     {
+      "text": "TCP traffic, made visible.",
+      "words": 4,
+      "chars": 26,
+      "lines": 2,
+      "size": 74.9,
+      "vw": 5.2,
+      "font": "Stack Sans Headline",
+      "weight": 600,
+      "tracking": -0.052,
+      "leading": 0.99,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.34,
+      "top": 209,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "A socket is only the start.",
+      "words": 6,
+      "chars": 27,
+      "lines": 2,
+      "size": 55.2,
+      "vw": 3.8,
+      "font": "Stack Sans Headline",
+      "weight": 400,
+      "tracking": -0.035,
+      "leading": 1.03,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.3,
+      "top": 914,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Inside the monitor",
+      "words": 3,
+      "chars": 18,
+      "lines": 1,
+      "size": 55.2,
+      "vw": 3.8,
+      "font": "Stack Sans Headline",
+      "weight": 400,
+      "tracking": -0.035,
+      "leading": 1.03,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.3,
+      "top": 1758,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "3",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 28.8,
+      "vw": 2,
+      "font": "Stack Sans Text",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.55,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.13,
+      "top": 2013,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "3",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 28.8,
+      "vw": 2,
+      "font": "Stack Sans Text",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.55,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.13,
+      "top": 2013,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "3",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 28.8,
+      "vw": 2,
+      "font": "Stack Sans Text",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.55,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.13,
+      "top": 2013,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "9",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 28.8,
+      "vw": 2,
+      "font": "Stack Sans Text",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.55,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.13,
+      "top": 2013,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "46 B",
+      "words": 2,
+      "chars": 4,
+      "lines": 1,
+      "size": 28.8,
+      "vw": 2,
+      "font": "Stack Sans Text",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.55,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.13,
+      "top": 2013,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "138 B",
+      "words": 2,
+      "chars": 5,
+      "lines": 1,
+      "size": 28.8,
+      "vw": 2,
+      "font": "Stack Sans Text",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.55,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.13,
+      "top": 2013,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "Follow one message.",
+      "words": 3,
+      "chars": 19,
+      "lines": 2,
+      "size": 55.2,
+      "vw": 3.8,
+      "font": "Stack Sans Headline",
+      "weight": 400,
+      "tracking": -0.035,
+      "leading": 1.03,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.3,
+      "top": 3229,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "From socket to screen.",
+      "words": 4,
+      "chars": 22,
+      "lines": 2,
+      "size": 55.2,
+      "vw": 3.8,
+      "font": "Stack Sans Headline",
+      "weight": 400,
+      "tracking": -0.035,
+      "leading": 1.03,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.3,
+      "top": 4002,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "What the source supports.",
+      "words": 4,
+      "chars": 25,
+      "lines": 2,
+      "size": 55.2,
+      "vw": 3.8,
+      "font": "Stack Sans Headline",
+      "weight": 400,
+      "tracking": -0.035,
+      "leading": 1.03,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.3,
+      "top": 4888,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Screens from the project.",
+      "words": 4,
+      "chars": 25,
+      "lines": 2,
+      "size": 55.2,
+      "vw": 3.8,
+      "font": "Stack Sans Headline",
+      "weight": 400,
+      "tracking": -0.035,
+      "leading": 1.03,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.3,
+      "top": 5804,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Project documentation",
+      "words": 2,
+      "chars": 21,
+      "lines": 2,
+      "size": 55.2,
+      "vw": 3.8,
+      "font": "Stack Sans Headline",
+      "weight": 400,
+      "tracking": -0.035,
+      "leading": 1.03,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.3,
+      "top": 6636,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "TCP Client-Server Communication Monitoring and Analysis System",
+      "words": 7,
+      "chars": 62,
+      "lines": 2,
+      "size": 29.6,
+      "vw": 2.1,
+      "font": "Stack Sans Headline",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.54,
+      "top": 7488,
+      "tag": "p",
+      "kind": "statement"
+     }
+    ],
+    "headingSummary": {
+     "count": 15,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 0,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Stack Sans Text",
+       "share": 0.85,
+       "mono": false
+      },
+      {
+       "family": "Stack Sans Headline",
+       "share": 0.08,
+       "mono": false
+      },
+      {
+       "family": "Consolas",
+       "share": 0.07,
+       "mono": true
+      }
+     ],
+     "familyCount": 3,
+     "sizes": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      22,
+      23,
+      30,
+      55,
+      75
+     ],
+     "sizeCount": 12,
+     "notLoaded": [
+      "Consolas"
+     ],
+     "body": {
+      "font": "Stack Sans Text",
+      "size": 22.7,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 9
+     },
+     "measureChars": 96,
+     "max": {
+      "size": 74.9,
+      "vw": 5.2,
+      "font": "Stack Sans Headline",
+      "text": "TCP traffic,made visible."
+     },
+     "monoShare": 0.07,
+     "monoProseShare": 0,
+     "monoFamilies": [
+      "Consolas"
+     ],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.03,
+     "centerShare": 0.05,
+     "smallText": 5
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#071522",
+     "bodyBgHsl": {
+      "h": 209,
+      "s": 0.66,
+      "l": 0.08
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#ece3f5",
+       "top": 1555,
+       "hsl": {
+        "h": 270,
+        "s": 0.47,
+        "l": 0.93
+       }
+      },
+      {
+       "color": "#0c1e30",
+       "top": 1889,
+       "hsl": {
+        "h": 210,
+        "s": 0.6,
+        "l": 0.12
+       }
+      },
+      {
+       "color": "#244057",
+       "top": 2076,
+       "hsl": {
+        "h": 207,
+        "s": 0.41,
+        "l": 0.24
+       }
+      },
+      {
+       "color": "#0a1928",
+       "top": 5646,
+       "hsl": {
+        "h": 210,
+        "s": 0.6,
+        "l": 0.1
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#a4b8cb",
+       "share": 0.59
+      },
+      {
+       "color": "#e8f0f8",
+       "share": 0.19
+      },
+      {
+       "color": "#c1d0df",
+       "share": 0.18
+      },
+      {
+       "color": "#6a5780",
+       "share": 0.03
+      },
+      {
+       "color": "#ffffff",
+       "share": 0
+      }
+     ],
+     "button": {
+      "bg": "#63a9ff",
+      "hsl": {
+       "h": 213,
+       "s": 1,
+       "l": 0.69
+      },
+      "fg": "#061523"
+     },
+     "lowContrast": [
+      {
+       "text": "Hello from client-1",
+       "ratio": 1.1,
+       "need": 4.5,
+       "size": 13.9,
+       "fg": "#e8f0f8",
+       "bg": "#ece3f5"
+      },
+      {
+       "text": "Inside the monitor",
+       "ratio": 1.1,
+       "need": 3,
+       "size": 55.2,
+       "fg": "#e8f0f8",
+       "bg": "#ece3f5"
+      },
+      {
+       "text": "client-1",
+       "ratio": 1.1,
+       "need": 4.5,
+       "size": 13.8,
+       "fg": "#e8f0f8",
+       "bg": "#ece3f5"
+      },
+      {
+       "text": "Hello from client-1",
+       "ratio": 1.1,
+       "need": 4.5,
+       "size": 12.8,
+       "fg": "#e8f0f8",
+       "bg": "#ece3f5"
+      },
+      {
+       "text": "TEXT",
+       "ratio": 1.1,
+       "need": 4.5,
+       "size": 12.8,
+       "fg": "#e8f0f8",
+       "bg": "#ece3f5"
+      },
+      {
+       "text": "From socket to screen.",
+       "ratio": 1.1,
+       "need": 3,
+       "size": 55.2,
+       "fg": "#e8f0f8",
+       "bg": "#ece3f5"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 2,
+     "inHero": 1,
+     "radius": 0,
+     "height": 47,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to content"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 7,
+     "hairlineSamples": [
+      "div.stack-strip.reveal 1348px",
+      "article.feature-row.reveal 638px",
+      "article.feature-row.reveal 638px",
+      "article.feature-row.reveal 638px",
+      "article.feature-row.reveal 638px"
+     ],
+     "outlinedBoxes": 5,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 8,
+     "boxRadius": 8,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 6,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 1947
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 6,
+     "fixed": false,
+     "height": 88,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "stack sans headline",
+     "stack sans text"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 7669,
+    "margins": {
+     "left": 46,
+     "right": 69
+    },
+    "sections": [
+     {
+      "sel": "section#top.hero.page-frame",
+      "tag": "section",
+      "top": 88,
+      "height": 668,
+      "words": 77,
+      "media": 0,
+      "middle": 194,
+      "heading": {
+       "text": "TCP traffic,",
+       "size": 75,
+       "tag": "h1"
+      },
+      "left": 46,
+      "right": 70,
+      "textLeft": 46,
+      "textRight": 70,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#overview.overview.section-block",
+      "tag": "section",
+      "top": 756,
+      "height": 798,
+      "words": 98,
+      "media": 0,
+      "middle": 26,
+      "heading": {
+       "text": "A socket is only the start.",
+       "size": 55,
+       "tag": "h2"
+      },
+      "left": 46,
+      "right": 113,
+      "textLeft": 46,
+      "textRight": 113,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#demo.demo-section.section-block",
+      "tag": "section",
+      "top": 1555,
+      "height": 1516,
+      "words": 189,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Inside the monitor",
+       "size": 55,
+       "tag": "h2"
+      },
+      "left": 46,
+      "right": 65,
+      "textLeft": 46,
+      "textRight": 65,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#protocol.protocol-section.section-block",
+      "tag": "section",
+      "top": 3071,
+      "height": 773,
+      "words": 82,
+      "media": 0,
+      "middle": 170,
+      "heading": {
+       "text": "Follow one message.",
+       "size": 55,
+       "tag": "h2"
+      },
+      "left": 46,
+      "right": 94,
+      "textLeft": 46,
+      "textRight": 94,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#architecture.architecture-section.section-block",
+      "tag": "section",
+      "top": 3844,
+      "height": 886,
+      "words": 81,
+      "media": 0,
+      "middle": 54,
+      "heading": {
+       "text": "From socket to screen.",
+       "size": 55,
+       "tag": "h2"
+      },
+      "left": 46,
+      "right": 76,
+      "textLeft": 46,
+      "textRight": 76,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.features-section.section-block",
+      "tag": "section",
+      "top": 4730,
+      "height": 916,
+      "words": 110,
+      "media": 0,
+      "middle": 148,
+      "heading": {
+       "text": "What the source supports.",
+       "size": 55,
+       "tag": "h2"
+      },
+      "left": 46,
+      "right": 51,
+      "textLeft": 46,
+      "textRight": 51,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#screenshots.screenshots-section.section-block",
+      "tag": "section",
+      "top": 5646,
+      "height": 832,
+      "words": 97,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Screens from the project.",
+       "size": 55,
+       "tag": "h2"
+      },
+      "left": 46,
+      "right": 88,
+      "textLeft": 46,
+      "textRight": 88,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#documentation.documentation-section.section-block",
+      "tag": "section",
+      "top": 6478,
+      "height": 956,
+      "words": 115,
+      "media": 0,
+      "middle": 110,
+      "heading": {
+       "text": "Project documentation",
+       "size": 55,
+       "tag": "h2"
+      },
+      "left": 46,
+      "right": 60,
+      "textLeft": 46,
+      "textRight": 60,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.site-footer.page-frame",
+      "tag": "footer",
+      "top": 7434,
+      "height": 235,
+      "words": 24,
+      "media": 0,
+      "middle": 405,
+      "heading": null,
+      "left": 46,
+      "right": 69,
+      "textLeft": 46,
+      "textRight": 69,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 1408,
+      "height": 304
+     },
+     {
+      "top": 2912,
+      "height": 308
+     },
+     {
+      "top": 3676,
+      "height": 316
+     },
+     {
+      "top": 4572,
+      "height": 308
+     },
+     {
+      "top": 5464,
+      "height": 332
+     },
+     {
+      "top": 6320,
+      "height": 308
+     }
+    ],
+    "h1s": [
+     {
+      "text": "TCP traffic, made visible.",
+      "size": 75,
+      "top": 209,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 46,
+      "n": 15
+     },
+     {
+      "x": 105,
+      "n": 6
+     },
+     {
+      "x": 846,
+      "n": 6
+     },
+     {
+      "x": 815,
+      "n": 4
+     },
+     {
+      "x": 603,
+      "n": 3
+     },
+     {
+      "x": 147,
+      "n": 1
+     },
+     {
+      "x": 244,
+      "n": 1
+     },
+     {
+      "x": 672,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 37,
+    "bodySize": 23,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0.22,
+    "voidBox": {
+     "x": 0,
+     "y": 660,
+     "w": 1200,
+     "h": 240
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 8,
+   "filled": [
+    0.51,
+    0.38,
+    1,
+    0.69,
+    0.86,
+    0.61,
+    0.77,
+    0.89
+   ],
+   "motion": {
+    "elements": 16,
+    "css": 4,
+    "transitions": 12,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 8046,
+     "screens": 7.9,
+     "words": 858,
+     "img": 0,
+     "video": 0,
+     "canvas": 0,
+     "svg": 56,
+     "sections": 11,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 2,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 2,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "TCP traffic, made visible.",
+     "words": 4,
+     "chars": 26,
+     "lines": 2,
+     "size": 51.2,
+     "vw": 6.7,
+     "font": "Stack Sans Headline",
+     "weight": 600,
+     "tracking": -0.052,
+     "leading": 0.99,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.48,
+     "top": 198,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "TCP traffic, made visible.",
+     "words": 4,
+     "lines": 2,
+     "size": 51.2,
+     "font": "Stack Sans Headline"
+    },
+    "headings": [
+     {
+      "text": "TCP traffic, made visible.",
+      "words": 4,
+      "chars": 26,
+      "lines": 2,
+      "size": 51.2,
+      "vw": 6.7,
+      "font": "Stack Sans Headline",
+      "weight": 600,
+      "tracking": -0.052,
+      "leading": 0.99,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.48,
+      "top": 198,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "A socket is only the start.",
+      "words": 6,
+      "chars": 27,
+      "lines": 2,
+      "size": 42.4,
+      "vw": 5.5,
+      "font": "Stack Sans Headline",
+      "weight": 400,
+      "tracking": -0.035,
+      "leading": 1.03,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.43,
+      "top": 1214,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Inside the monitor",
+      "words": 3,
+      "chars": 18,
+      "lines": 1,
+      "size": 42.4,
+      "vw": 5.5,
+      "font": "Stack Sans Headline",
+      "weight": 400,
+      "tracking": -0.035,
+      "leading": 1.03,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.43,
+      "top": 2064,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Follow one message.",
+      "words": 3,
+      "chars": 19,
+      "lines": 2,
+      "size": 42.4,
+      "vw": 5.5,
+      "font": "Stack Sans Headline",
+      "weight": 400,
+      "tracking": -0.035,
+      "leading": 1.03,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.43,
+      "top": 3783,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "From socket to screen.",
+      "words": 4,
+      "chars": 22,
+      "lines": 2,
+      "size": 42.4,
+      "vw": 5.5,
+      "font": "Stack Sans Headline",
+      "weight": 400,
+      "tracking": -0.035,
+      "leading": 1.03,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.43,
+      "top": 4795,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "What the source supports.",
+      "words": 4,
+      "chars": 25,
+      "lines": 2,
+      "size": 42.4,
+      "vw": 5.5,
+      "font": "Stack Sans Headline",
+      "weight": 400,
+      "tracking": -0.035,
+      "leading": 1.03,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.43,
+      "top": 5558,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Screens from the project.",
+      "words": 4,
+      "chars": 25,
+      "lines": 2,
+      "size": 42.4,
+      "vw": 5.5,
+      "font": "Stack Sans Headline",
+      "weight": 400,
+      "tracking": -0.035,
+      "leading": 1.03,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.43,
+      "top": 6462,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Project documentation",
+      "words": 2,
+      "chars": 21,
+      "lines": 2,
+      "size": 42.4,
+      "vw": 5.5,
+      "font": "Stack Sans Headline",
+      "weight": 400,
+      "tracking": -0.035,
+      "leading": 1.03,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.43,
+      "top": 7155,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 8,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 4,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Stack Sans Text",
+       "share": 0.85,
+       "mono": false
+      },
+      {
+       "family": "Stack Sans Headline",
+       "share": 0.08,
+       "mono": false
+      },
+      {
+       "family": "Consolas",
+       "share": 0.07,
+       "mono": true
+      }
+     ],
+     "familyCount": 3,
+     "sizes": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      20,
+      21,
+      22,
+      24,
+      42,
+      51
+     ],
+     "sizeCount": 12,
+     "notLoaded": [
+      "Consolas"
+     ],
+     "body": {
+      "font": "Stack Sans Text",
+      "size": 20.8,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 9
+     },
+     "measureChars": 51,
+     "max": {
+      "size": 51.2,
+      "vw": 6.7,
+      "font": "Stack Sans Headline",
+      "text": "TCP traffic,made visible."
+     },
+     "monoShare": 0.07,
+     "monoProseShare": 0,
+     "monoFamilies": [
+      "Consolas"
+     ],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.03,
+     "centerShare": 0.05,
+     "smallText": 5
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#071522",
+     "bodyBgHsl": {
+      "h": 209,
+      "s": 0.66,
+      "l": 0.08
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#0c1e30",
+       "top": 583,
+       "hsl": {
+        "h": 210,
+        "s": 0.6,
+        "l": 0.12
+       }
+      },
+      {
+       "color": "#ece3f5",
+       "top": 1864,
+       "hsl": {
+        "h": 270,
+        "s": 0.47,
+        "l": 0.93
+       }
+      },
+      {
+       "color": "#244057",
+       "top": 2463,
+       "hsl": {
+        "h": 207,
+        "s": 0.41,
+        "l": 0.24
+       }
+      },
+      {
+       "color": "#0a1928",
+       "top": 6337,
+       "hsl": {
+        "h": 210,
+        "s": 0.6,
+        "l": 0.1
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#a4b8cb",
+       "share": 0.59
+      },
+      {
+       "color": "#e8f0f8",
+       "share": 0.19
+      },
+      {
+       "color": "#c1d0df",
+       "share": 0.18
+      },
+      {
+       "color": "#6a5780",
+       "share": 0.03
+      },
+      {
+       "color": "#ffffff",
+       "share": 0
+      }
+     ],
+     "button": {
+      "bg": "#63a9ff",
+      "hsl": {
+       "h": 213,
+       "s": 1,
+       "l": 0.69
+      },
+      "fg": "#061523"
+     },
+     "lowContrast": [
+      {
+       "text": "Hello from client-1",
+       "ratio": 1.1,
+       "need": 4.5,
+       "size": 13.9,
+       "fg": "#e8f0f8",
+       "bg": "#ece3f5"
+      },
+      {
+       "text": "Inside the monitor",
+       "ratio": 1.1,
+       "need": 3,
+       "size": 42.4,
+       "fg": "#e8f0f8",
+       "bg": "#ece3f5"
+      },
+      {
+       "text": "client-1",
+       "ratio": 1.1,
+       "need": 4.5,
+       "size": 13.8,
+       "fg": "#e8f0f8",
+       "bg": "#ece3f5"
+      },
+      {
+       "text": "Hello from client-1",
+       "ratio": 1.1,
+       "need": 4.5,
+       "size": 12.8,
+       "fg": "#e8f0f8",
+       "bg": "#ece3f5"
+      },
+      {
+       "text": "TEXT",
+       "ratio": 1.1,
+       "need": 4.5,
+       "size": 12.8,
+       "fg": "#e8f0f8",
+       "bg": "#ece3f5"
+      },
+      {
+       "text": "From socket to screen.",
+       "ratio": 1.1,
+       "need": 3,
+       "size": 42.4,
+       "fg": "#e8f0f8",
+       "bg": "#ece3f5"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 2,
+     "inHero": 1,
+     "radius": 0,
+     "height": 46,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to content"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 7,
+     "hairlineSamples": [
+      "div.stack-strip.reveal 724px",
+      "article.feature-row.reveal 343px",
+      "article.feature-row.reveal 343px",
+      "article.feature-row.reveal 343px",
+      "article.feature-row.reveal 343px"
+     ],
+     "outlinedBoxes": 5,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 8,
+     "boxRadius": 8,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 6,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 2262
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 5,
+     "fixed": false,
+     "height": 75,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "stack sans headline",
+     "stack sans text"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 8046,
+    "margins": {
+     "left": 22,
+     "right": 30
+    },
+    "sections": [
+     {
+      "sel": "section#top.hero.page-frame",
+      "tag": "section",
+      "top": 75,
+      "height": 1014,
+      "words": 77,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "TCP traffic,",
+       "size": 51,
+       "tag": "h1"
+      },
+      "left": 22,
+      "right": 46,
+      "textLeft": 22,
+      "textRight": 46,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#overview.overview.section-block",
+      "tag": "section",
+      "top": 1089,
+      "height": 775,
+      "words": 98,
+      "media": 0,
+      "middle": 26,
+      "heading": {
+       "text": "A socket is only the start.",
+       "size": 42,
+       "tag": "h2"
+      },
+      "left": 22,
+      "right": 25,
+      "textLeft": 22,
+      "textRight": 25,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#demo.demo-section.section-block",
+      "tag": "section",
+      "top": 1864,
+      "height": 1832,
+      "words": 189,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Inside the monitor",
+       "size": 42,
+       "tag": "h2"
+      },
+      "left": 22,
+      "right": 23,
+      "textLeft": 22,
+      "textRight": 23,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#protocol.protocol-section.section-block",
+      "tag": "section",
+      "top": 3695,
+      "height": 944,
+      "words": 82,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Follow one message.",
+       "size": 42,
+       "tag": "h2"
+      },
+      "left": 22,
+      "right": 43,
+      "textLeft": 22,
+      "textRight": 43,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#architecture.architecture-section.section-block",
+      "tag": "section",
+      "top": 4639,
+      "height": 825,
+      "words": 81,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "From socket to screen.",
+       "size": 42,
+       "tag": "h2"
+      },
+      "left": 22,
+      "right": 22,
+      "textLeft": 22,
+      "textRight": 22,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.features-section.section-block",
+      "tag": "section",
+      "top": 5464,
+      "height": 872,
+      "words": 110,
+      "media": 0,
+      "middle": 107,
+      "heading": {
+       "text": "What the source supports.",
+       "size": 42,
+       "tag": "h2"
+      },
+      "left": 22,
+      "right": 27,
+      "textLeft": 22,
+      "textRight": 27,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#screenshots.screenshots-section.section-block",
+      "tag": "section",
+      "top": 6337,
+      "height": 693,
+      "words": 97,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Screens from the project.",
+       "size": 42,
+       "tag": "h2"
+      },
+      "left": 22,
+      "right": 45,
+      "textLeft": 22,
+      "textRight": 45,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#documentation.documentation-section.section-block",
+      "tag": "section",
+      "top": 7030,
+      "height": 795,
+      "words": 115,
+      "media": 0,
+      "middle": 15,
+      "heading": {
+       "text": "Project documentation",
+       "size": 42,
+       "tag": "h2"
+      },
+      "left": 22,
+      "right": 32,
+      "textLeft": 22,
+      "textRight": 32,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.site-footer.page-frame",
+      "tag": "footer",
+      "top": 7825,
+      "height": 221,
+      "words": 24,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 22,
+      "right": 45,
+      "textLeft": 22,
+      "textRight": 45,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "TCP traffic, made visible.",
+      "size": 51,
+      "top": 198,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 22,
+      "n": 15
+     },
+     {
+      "x": 81,
+      "n": 6
+     },
+     {
+      "x": 439,
+      "n": 6
+     },
+     {
+      "x": 462,
+      "n": 4
+     },
+     {
+      "x": 321,
+      "n": 3
+     },
+     {
+      "x": 40,
+      "n": 1
+     },
+     {
+      "x": 220,
+      "n": 1
+     },
+     {
+      "x": 339,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 37,
+    "bodySize": 21,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    0.51,
+    0.44,
+    0.76,
+    1,
+    0.69,
+    0.74,
+    1,
+    0.64,
+    0.49,
+    0.92,
+    0.98,
+    0.83
+   ],
+   "motion": {
+    "elements": 16,
+    "css": 4,
+    "transitions": 12,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 9988,
+     "screens": 11.8,
+     "words": 859,
+     "img": 0,
+     "video": 0,
+     "canvas": 0,
+     "svg": 56,
+     "sections": 11,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 2,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 1,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "TCP traffic, made visible.",
+     "words": 4,
+     "chars": 26,
+     "lines": 2,
+     "size": 50.7,
+     "vw": 13,
+     "font": "Stack Sans Headline",
+     "weight": 600,
+     "tracking": -0.052,
+     "leading": 1,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.84,
+     "top": 192,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "TCP traffic, made visible.",
+     "words": 4,
+     "lines": 2,
+     "size": 50.7,
+     "font": "Stack Sans Headline"
+    },
+    "headings": [
+     {
+      "text": "TCP traffic, made visible.",
+      "words": 4,
+      "chars": 26,
+      "lines": 2,
+      "size": 50.7,
+      "vw": 13,
+      "font": "Stack Sans Headline",
+      "weight": 600,
+      "tracking": -0.052,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.84,
+      "top": 192,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "A socket is only the start.",
+      "words": 6,
+      "chars": 27,
+      "lines": 2,
+      "size": 35.1,
+      "vw": 9,
+      "font": "Stack Sans Headline",
+      "weight": 400,
+      "tracking": -0.035,
+      "leading": 1.03,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.7,
+      "top": 1077,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Inside the monitor",
+      "words": 3,
+      "chars": 18,
+      "lines": 1,
+      "size": 35.1,
+      "vw": 9,
+      "font": "Stack Sans Headline",
+      "weight": 400,
+      "tracking": -0.035,
+      "leading": 1.03,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.7,
+      "top": 2046,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Follow one message.",
+      "words": 3,
+      "chars": 19,
+      "lines": 2,
+      "size": 35.1,
+      "vw": 9,
+      "font": "Stack Sans Headline",
+      "weight": 400,
+      "tracking": -0.035,
+      "leading": 1.03,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.7,
+      "top": 3915,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "From socket to screen.",
+      "words": 4,
+      "chars": 22,
+      "lines": 2,
+      "size": 35.1,
+      "vw": 9,
+      "font": "Stack Sans Headline",
+      "weight": 400,
+      "tracking": -0.035,
+      "leading": 1.03,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.7,
+      "top": 5091,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "What the source supports.",
+      "words": 4,
+      "chars": 25,
+      "lines": 2,
+      "size": 35.1,
+      "vw": 9,
+      "font": "Stack Sans Headline",
+      "weight": 400,
+      "tracking": -0.035,
+      "leading": 1.03,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.7,
+      "top": 6277,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Screens from the project.",
+      "words": 4,
+      "chars": 25,
+      "lines": 2,
+      "size": 35.1,
+      "vw": 9,
+      "font": "Stack Sans Headline",
+      "weight": 400,
+      "tracking": -0.035,
+      "leading": 1.03,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.7,
+      "top": 7449,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Project documentation",
+      "words": 2,
+      "chars": 21,
+      "lines": 2,
+      "size": 35.1,
+      "vw": 9,
+      "font": "Stack Sans Headline",
+      "weight": 400,
+      "tracking": -0.035,
+      "leading": 1.03,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.7,
+      "top": 8752,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 8,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 4,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Stack Sans Text",
+       "share": 0.85,
+       "mono": false
+      },
+      {
+       "family": "Stack Sans Headline",
+       "share": 0.08,
+       "mono": false
+      },
+      {
+       "family": "Consolas",
+       "share": 0.07,
+       "mono": true
+      }
+     ],
+     "familyCount": 3,
+     "sizes": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20,
+      22,
+      35,
+      51
+     ],
+     "sizeCount": 11,
+     "notLoaded": [
+      "Consolas"
+     ],
+     "body": {
+      "font": "Stack Sans Text",
+      "size": 14.6,
+      "leading": 1.45,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 9
+     },
+     "measureChars": 44,
+     "max": {
+      "size": 50.7,
+      "vw": 13,
+      "font": "Stack Sans Headline",
+      "text": "TCP traffic,made visible."
+     },
+     "monoShare": 0.07,
+     "monoProseShare": 0,
+     "monoFamilies": [
+      "Consolas"
+     ],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.03,
+     "centerShare": 0.05,
+     "smallText": 19
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#071522",
+     "bodyBgHsl": {
+      "h": 209,
+      "s": 0.66,
+      "l": 0.08
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#0c1e30",
+       "top": 551,
+       "hsl": {
+        "h": 210,
+        "s": 0.6,
+        "l": 0.12
+       }
+      },
+      {
+       "color": "#ece3f5",
+       "top": 1964,
+       "hsl": {
+        "h": 270,
+        "s": 0.47,
+        "l": 0.93
+       }
+      },
+      {
+       "color": "#244057",
+       "top": 2621,
+       "hsl": {
+        "h": 207,
+        "s": 0.41,
+        "l": 0.24
+       }
+      },
+      {
+       "color": "#0a1928",
+       "top": 7367,
+       "hsl": {
+        "h": 210,
+        "s": 0.6,
+        "l": 0.1
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#a4b8cb",
+       "share": 0.59
+      },
+      {
+       "color": "#e8f0f8",
+       "share": 0.19
+      },
+      {
+       "color": "#c1d0df",
+       "share": 0.18
+      },
+      {
+       "color": "#6a5780",
+       "share": 0.03
+      },
+      {
+       "color": "#ffffff",
+       "share": 0
+      }
+     ],
+     "button": {
+      "bg": "#63a9ff",
+      "hsl": {
+       "h": 213,
+       "s": 1,
+       "l": 0.69
+      },
+      "fg": "#061523"
+     },
+     "lowContrast": [
+      {
+       "text": "Hello from client-1",
+       "ratio": 1.1,
+       "need": 4.5,
+       "size": 12.8,
+       "fg": "#e8f0f8",
+       "bg": "#ece3f5"
+      },
+      {
+       "text": "Inside the monitor",
+       "ratio": 1.1,
+       "need": 3,
+       "size": 35.1,
+       "fg": "#e8f0f8",
+       "bg": "#ece3f5"
+      },
+      {
+       "text": "client-1",
+       "ratio": 1.1,
+       "need": 4.5,
+       "size": 13.8,
+       "fg": "#e8f0f8",
+       "bg": "#ece3f5"
+      },
+      {
+       "text": "Hello from client-1",
+       "ratio": 1.1,
+       "need": 4.5,
+       "size": 12.8,
+       "fg": "#e8f0f8",
+       "bg": "#ece3f5"
+      },
+      {
+       "text": "TEXT",
+       "ratio": 1.1,
+       "need": 4.5,
+       "size": 12.8,
+       "fg": "#e8f0f8",
+       "bg": "#ece3f5"
+      },
+      {
+       "text": "TEXT",
+       "ratio": 1.2,
+       "need": 4.5,
+       "size": 12.8,
+       "fg": "#ffffff",
+       "bg": "#ece3f5"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 2,
+     "inHero": 1,
+     "radius": 0,
+     "height": 45,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to content"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 7,
+     "hairlineSamples": [
+      "div.stack-strip.reveal 354px",
+      "article.feature-row.reveal 354px",
+      "article.feature-row.reveal 354px",
+      "article.feature-row.reveal 354px",
+      "article.feature-row.reveal 354px"
+     ],
+     "outlinedBoxes": 5,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 8,
+     "boxRadius": 8,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 6,
+     "fixed": false,
+     "height": 79,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "stack sans headline",
+     "stack sans text"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 9988,
+    "margins": {
+     "left": 18,
+     "right": 19
+    },
+    "sections": [
+     {
+      "sel": "section#top.hero.page-frame",
+      "tag": "section",
+      "top": 79,
+      "height": 916,
+      "words": 77,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "TCP traffic,",
+       "size": 51,
+       "tag": "h1"
+      },
+      "left": 18,
+      "right": 26,
+      "textLeft": 18,
+      "textRight": 26,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#overview.overview.section-block",
+      "tag": "section",
+      "top": 995,
+      "height": 969,
+      "words": 98,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "A socket is only the start.",
+       "size": 35,
+       "tag": "h2"
+      },
+      "left": 18,
+      "right": 20,
+      "textLeft": 18,
+      "textRight": 20,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#demo.demo-section.section-block",
+      "tag": "section",
+      "top": 1964,
+      "height": 1869,
+      "words": 182,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Inside the monitor",
+       "size": 35,
+       "tag": "h2"
+      },
+      "left": 18,
+      "right": 26,
+      "textLeft": 18,
+      "textRight": 26,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#protocol.protocol-section.section-block",
+      "tag": "section",
+      "top": 3833,
+      "height": 1176,
+      "words": 82,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Follow one message.",
+       "size": 35,
+       "tag": "h2"
+      },
+      "left": 18,
+      "right": 23,
+      "textLeft": 18,
+      "textRight": 23,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#architecture.architecture-section.section-block",
+      "tag": "section",
+      "top": 5009,
+      "height": 1186,
+      "words": 81,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "From socket to screen.",
+       "size": 35,
+       "tag": "h2"
+      },
+      "left": 18,
+      "right": 19,
+      "textLeft": 18,
+      "textRight": 19,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.features-section.section-block",
+      "tag": "section",
+      "top": 6195,
+      "height": 1172,
+      "words": 110,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "What the source supports.",
+       "size": 35,
+       "tag": "h2"
+      },
+      "left": 18,
+      "right": 20,
+      "textLeft": 18,
+      "textRight": 20,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#screenshots.screenshots-section.section-block",
+      "tag": "section",
+      "top": 7367,
+      "height": 1303,
+      "words": 97,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Screens from the project.",
+       "size": 35,
+       "tag": "h2"
+      },
+      "left": 18,
+      "right": 28,
+      "textLeft": 18,
+      "textRight": 28,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#documentation.documentation-section.section-block",
+      "tag": "section",
+      "top": 8670,
+      "height": 1077,
+      "words": 115,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Project documentation",
+       "size": 35,
+       "tag": "h2"
+      },
+      "left": 18,
+      "right": 18,
+      "textLeft": 18,
+      "textRight": 39,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.site-footer.page-frame",
+      "tag": "footer",
+      "top": 9748,
+      "height": 241,
+      "words": 24,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 18,
+      "right": 29,
+      "textLeft": 18,
+      "textRight": 29,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "TCP traffic, made visible.",
+      "size": 51,
+      "top": 192,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 18,
+      "n": 23
+     },
+     {
+      "x": 77,
+      "n": 10
+     },
+     {
+      "x": 35,
+      "n": 3
+     }
+    ],
+    "leftBlocks": 36,
+    "bodySize": 15,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "FAIL",
+   "id": "hairline",
+   "width": 1440,
+   "message": "7 thin rule(s)/divider line(s): div.stack-strip.reveal 1348px | article.feature-row.reveal 638px | article.feature-row.reveal 638px | article.feature-row.reveal 638px",
+   "fix": "Delete. Separate with space, a tone change, or scale. Lines are only for real tables and form fields.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "outlined-box",
+   "width": 1440,
+   "message": "5 boxes drawn with a 1px outline.",
+   "fix": "Define a surface by its fill (one tone step from the page) or leave the content unboxed.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "contrast",
+   "width": 1440,
+   "message": "Unreadable text: \"Hello from client-1\" 1.1:1 (#e8f0f8 on #ece3f5); \"Inside the monitor\" 1.1:1 (#e8f0f8 on #ece3f5); \"client-1\" 1.1:1 (#e8f0f8 on #ece3f5); \"Hello from client-1\" 1.1:1 (#e8f0f8 on #ece3f5)",
+   "fix": "Raise contrast to at least 4.5:1 for text, 3:1 for large display.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "font-count",
+   "width": 1440,
+   "message": "3 typefaces in use (Stack Sans Text, Stack Sans Headline, Consolas).",
+   "fix": "Two at most.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "font-fallback",
+   "width": 1440,
+   "message": "Typeface(s) declared but not loaded, so a fallback is rendering: Consolas",
+   "fix": "Fix the font URL / family name, or the screenshots you are judging are not the design.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "size-count",
+   "width": 1440,
+   "message": "12 different font sizes (12, 13, 14, 15, 16, 17, 18, 22, 23, 30, 55, 75).",
+   "fix": "A page needs about five: display, heading, lead, body, small.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "few-pictures",
+   "width": 1440,
+   "message": "Only 2 picture(s) on the page (0 photographs, footage or raster images, 2 interface fragments). Drawings in SVG do not count.",
+   "fix": "Find real pictures of the subject's world with scripts/assets.mjs (photographs, archival images, maps, engravings, footage), download them to assets/ and give them room: a hero picture, one per section that has a subject, a full-width band. At least four, usually six to twelve."
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "measure",
+   "width": 1440,
+   "message": "Longest paragraph runs about 96 characters per line.",
+   "fix": "Cap paragraphs at 45–75 characters (max-width: 60ch)."
+  },
+  {
+   "level": "FAIL",
+   "id": "small-text",
+   "width": 1440,
+   "message": "5 text blocks under 13px.",
+   "fix": "Nothing meant to be read goes below 13px.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "dev-server",
+   "width": 1440,
+   "message": "This page is served by a development server (Vite, webpack or Next in dev mode).",
+   "fix": "Run the last gate on the production build too (vite build && vite preview, next build && next start, or the built index.html): minifiers and bundlers change the CSS a visitor receives.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "off-centre",
+   "width": 1440,
+   "message": "The margins differ: 46px on the left, 69px on the right, at 1440px.",
+   "fix": "Put the navigation and the content on one pair of margins; check for padding on one side only, a scrollbar gutter, or a header on another inset than the page."
+  },
+  {
+   "level": "FAIL",
+   "id": "body-size",
+   "width": 390,
+   "message": "Body text is 14.6px (the size most of the running text is set in).",
+   "fix": "Body copy 16–20px. Map small sizes from blueprints onto your body step."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "C:\\Users\\Administrator\\cnAAT\\.taste-skill\\before\\desktop-fold.jpg",
+   "pages": [
+    "C:\\Users\\Administrator\\cnAAT\\.taste-skill\\before\\desktop-page-01.jpg",
+    "C:\\Users\\Administrator\\cnAAT\\.taste-skill\\before\\desktop-page-02.jpg",
+    "C:\\Users\\Administrator\\cnAAT\\.taste-skill\\before\\desktop-page-03.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "C:\\Users\\Administrator\\cnAAT\\.taste-skill\\before\\tablet-fold.jpg",
+   "pages": [
+    "C:\\Users\\Administrator\\cnAAT\\.taste-skill\\before\\tablet-page-01.jpg",
+    "C:\\Users\\Administrator\\cnAAT\\.taste-skill\\before\\tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "C:\\Users\\Administrator\\cnAAT\\.taste-skill\\before\\mobile-fold.jpg",
+   "pages": [
+    "C:\\Users\\Administrator\\cnAAT\\.taste-skill\\before\\mobile-page-01.jpg",
+    "C:\\Users\\Administrator\\cnAAT\\.taste-skill\\before\\mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}
